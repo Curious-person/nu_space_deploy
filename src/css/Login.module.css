@@ -1,0 +1,79 @@
+/* Login page layout */
+.container {
+    width: 100%;
+    min-height: 100%;
+}
+
+/* styles.css */
+.left-container {
+    @apply w-[30%] min-h-screen float-left bg-card-bg;
+}
+
+.right-container {
+    width: 70%;
+    height: 100vh;
+    float: right;
+}
+
+.clearfix::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+.heading {
+    width: 100%;
+}
+
+.heading h1 {
+    margin-left: 50px;
+}
+
+.login-container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: auto;
+}
+
+.small-text {
+    font-size: 12px;
+    font-weight: 300;
+}
+
+.small-text-container {
+    display: flex;
+    justify-content: start;
+    width: 100%;
+    margin-top: 10px;
+
+}
+
+
+@media (max-width: 1000px) {
+
+
+    .left-container {
+        width: 50%;
+
+
+    }
+
+    .right-container {
+        width: 50%;
+    }
+
+
+}
+
+/* Small (sm) */
+@media (max-width: 640px) {
+    .left-container {
+        width: 100%;
+    }
+
+    .right-container {
+        display: none;
+    }
+}
